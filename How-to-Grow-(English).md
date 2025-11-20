@@ -6,4 +6,4 @@ The specific materials are as follows.
 
 - Common stones in the Overworld, as well as the slabs, stairs and walls crafted from them.
 - Items tagged "**cp_lib:embryo_material_overworld**"
-<img width="1600" height="750" alt="overworld embryo shards all" src="https://github.com/user-attachments/assets/c80b4746-9af4-45e4-87fb-a1a9e6a19cb9" />
+<img width="1600" height="700" alt="overworld embryo shards all" src="https://github.com/user-attachments/assets/c80b4746-9af4-45e4-87fb-a1a9e6a19cb9" />
