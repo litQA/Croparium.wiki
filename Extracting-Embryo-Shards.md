@@ -10,7 +10,7 @@ Hold the corresponding material and right-click the stonecutter to attempt extra
 You can change the chance of success in the configuration file _(config/croparium/English Config.json)_, by editing the valueof the key`"This value determines the success rate of obtaining embryo shards each time in the classic stonecutter  (Default: 0.3)"` 
 
 The specific materials corresponding to different embryo shards are as follows.
-# Overworld Embryo Shards <img width="32" height="32" alt="cp_lib__overworld_embryo_shard" src="https://github.com/user-attachments/assets/26440526-f6bc-4c6f-85f5-e2720f3f03ea" />
+# Overworld Embryo Shards <img width="16" height="16" alt="ore shard" src="https://github.com/user-attachments/assets/23e0228d-f96e-4872-8e03-211662806a51" />
 
 - Common stones in the Overworld dimension (such as stone, cobblestone,deepslate, granite, sandstones) as well as the slabs, stairs and walls crafted from them. 
 - Hardened clay, terracotta, concrete and raw ore blocks from overworld are also extractable.
@@ -22,7 +22,7 @@ The specific materials corresponding to different embryo shards are as follows.
 <img width="850" height="250" alt="overworld embryo shards3" src="https://github.com/user-attachments/assets/e5845574-4598-40e5-bc09-8b8a4c2d8658" />
 </details>
 
-# Nether Embryo Shards <img width="32" height="32" alt="nether embryo shard" src="https://github.com/user-attachments/assets/018e8a51-1923-434c-ac72-b576ec0ccfde" />
+# Nether Embryo Shards <img width="16" height="16" alt="nether ore shard" src="https://github.com/user-attachments/assets/e1e023ae-98a9-4c0b-b41b-9236d674bfeb" />
 
 - Common stones in the Nether dimension as well as the slabs, stairs and walls crafted from them.
 - Items tagged `#cp_lib:embryo_material_nether`
@@ -40,7 +40,7 @@ The specific materials corresponding to different embryo shards are as follows.
 <img width="850" height="200" alt="end embryo shards" src="https://github.com/user-attachments/assets/8d4a50f7-7706-4c3c-86e8-196536fe3814" />
 </details>
 
-# Biomass Embryo Shards<img width="32" height="32" alt="biomass 32" src="https://github.com/user-attachments/assets/a101d926-1d81-4b97-a9b2-337c15ac1346" />
+# Biomass Embryo Shards <img width="32" height="32" alt="biomass 32" src="https://github.com/user-attachments/assets/a101d926-1d81-4b97-a9b2-337c15ac1346" />
 
 - Rotten flesh block, Fermented biomass block, Entity head and some other biomass blocks.
 - Items tagged `#cp_lib:embryo_material_biomass`
