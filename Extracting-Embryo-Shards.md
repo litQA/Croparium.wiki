@@ -1,8 +1,9 @@
-# Extracting Embryo Shards
-Hold the corresponding material and right-click the stonecutter to attempt extraction. Each extraction has a 32% chance of success, and a corresponding type of embryo shard will drop upon success.
+Hold the corresponding material and right-click the stonecutter to attempt extraction. Each extraction has a 30% chance of success, and a corresponding type of embryo shard will drop upon success.
 
-The specific materials are as follows.
-## Overworld Embryo Shards <img width="32" height="32" alt="cp_lib__overworld_embryo_shard" src="https://github.com/user-attachments/assets/26440526-f6bc-4c6f-85f5-e2720f3f03ea" />
+You can change the chance of success in the configuation files, by editing the key`"This value determines the success rate of obtaining embryo shards each time in the classic stonecutter  (Default: 0.3)"` 
+
+The specific materials corresponding to different embryo shards are as follows.
+# Overworld Embryo Shards <img width="32" height="32" alt="cp_lib__overworld_embryo_shard" src="https://github.com/user-attachments/assets/26440526-f6bc-4c6f-85f5-e2720f3f03ea" />
 
 - Common stones in the Overworld dimension (such as stone, cobblestone,deepslate, granite, sandstones) as well as the slabs, stairs and walls crafted from them. 
 - Hardened clay, terracotta, concrete and raw ore blocks from overworld are also extractable.
@@ -14,7 +15,7 @@ The specific materials are as follows.
 <img width="850" height="400" alt="overworld embryo shards3" src="https://github.com/user-attachments/assets/a741df32-182f-4791-b069-f96358fb8809" />
 </details>
 
-## Nether Embryo Shards <img width="32" height="32" alt="nether embryo shard" src="https://github.com/user-attachments/assets/018e8a51-1923-434c-ac72-b576ec0ccfde" />
+# Nether Embryo Shards <img width="32" height="32" alt="nether embryo shard" src="https://github.com/user-attachments/assets/018e8a51-1923-434c-ac72-b576ec0ccfde" />
 
 - Common stones in the Nether dimension as well as the slabs, stairs and walls crafted from them.
 - Items tagged "**cp_lib:embryo_material_nether**"
@@ -25,11 +26,12 @@ The specific materials are as follows.
 </details>
 
 
-## End Embryo Shards <img width="16" height="16" alt="end ore shard" src="https://github.com/user-attachments/assets/bd1f64ae-53b5-4518-831a-c768b79baf34" />
+# End Embryo Shards <img width="16" height="16" alt="end ore shard" src="https://github.com/user-attachments/assets/bd1f64ae-53b5-4518-831a-c768b79baf34" />
 - Common stones in the End dimension as well as the slabs, stairs and walls crafted from them.
 - Items tagged "**cp_lib:embryo_material_end**"
 <details>
   <summary>Click to show available blocks (Up to 1.21.8)</summary>
 
+<img width="850" height="400" alt="end embryo shards" src="https://github.com/user-attachments/assets/3334898b-8445-48db-a75e-3feda3d023ea" />
 
 </details>
