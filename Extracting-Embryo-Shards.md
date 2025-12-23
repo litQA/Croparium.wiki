@@ -35,3 +35,11 @@ The specific materials corresponding to different embryo shards are as follows.
 <img width="850" height="400" alt="end embryo shards" src="https://github.com/user-attachments/assets/3334898b-8445-48db-a75e-3feda3d023ea" />
 
 </details>
+
+# Biomass Embryo Shards<img width="32" height="32" alt="biomass 32" src="https://github.com/user-attachments/assets/a101d926-1d81-4b97-a9b2-337c15ac1346" />
+
+- Rotten flesh block, Fermented biomass block, Entity head and some other biomass blocks.
+- Items tagged "**cp_lib:embryo_material_biomass**"
+#### Rotten flesh block recipe
+
+#### Fermented biomass block recipe (Shapeless)
