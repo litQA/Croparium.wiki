@@ -1,8 +1,9 @@
 
 <img width="850" height="400" alt="extracting embryo shards" src="https://github.com/user-attachments/assets/90ed23ea-10a5-4d0d-8707-518e591d3a60" />
 
-# This Page Helps You Learn How To Extract And Obtain Different Embryo Shards
-## _This page is currently under construction_
+**This Page Helps You Learn How To Extract And Obtain Different Embryo Shards**
+
+_This page is currently under construction_
 
 Hold the corresponding material and right-click the stonecutter to attempt extraction. Each extraction has a 30% chance of success, and a corresponding type of embryo shard will drop upon success.
 
