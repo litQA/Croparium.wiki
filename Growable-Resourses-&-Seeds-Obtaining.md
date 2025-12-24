@@ -13,4 +13,27 @@ Here are some examples:
 - For resources like iron and Netherite, which have corresponding raw ore, you need to use the corresponding raw ore when crafting their seeds.
 - Currently, there are 8 types of resources growable in the mod, corresponding to 8 types of embryo shards.
 
-# 
+# Specific growable resources and their seeds' recipes
+
+## Vanilla Minecraft
+There are 5 types of growable resourses in vanilla minecraft with this mod: **Overworld Minerals, Nether Minerals, Biomass Resourses and Marine Resourses.**
+
+### Overworld Minerals
+
+|Template|All Growable Resoureses (Up to Mod 4.6.4)|
+|:---: |:---: |
+|<img width="260" height="160" alt="原版主世界资源示例" src="https://github.com/user-attachments/assets/635c3db0-6c0d-4a71-9921-d248f10d574c" /> |<img width="260" height="160" alt="原版主世界资源大全" src="https://github.com/user-attachments/assets/204f446c-a50e-4a05-9d6f-f55221a717f0" /> |
+
+
+
+
+## Nether Minerals
+
+|Template|All Growable Resoureses (Up to Mod 4.6.4)|
+|:---: |:---: |
+|<img width="260" height="160" alt="原版下界资源配方示例" src="https://github.com/user-attachments/assets/47e625c2-ba46-4d7e-98dc-e75275581022" />|<img width="260" height="160" alt="原版下界资源大全" src="https://github.com/user-attachments/assets/1ae216ee-60aa-4b62-8cbd-3baeb634c474" /> |
+
+
+
+
+
