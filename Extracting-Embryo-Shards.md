@@ -7,14 +7,15 @@ _This page is currently under construction_
 
 <img width="850" height="200" alt="get a classic stonecutter" src="https://github.com/user-attachments/assets/c1b29226-9773-4209-9b54-32d0db4461f4" />
 
-| ![cplib stonecutter](https://github.com/user-attachments/assets/6f3278a3-4a56-4c68-aca7-63ece3b49163) | Hold the corresponding material and right-click the stonecutter to attempt extraction. | 
-| :---: | :---:| 
+
+
+| ![cplib stonecutter](https://github.com/user-attachments/assets/6f3278a3-4a56-4c68-aca7-63ece3b49163)|
+| :---: |
+| Hold the corresponding material and right-click the stonecutter to attempt extraction. |
 
 
 
-
-
-Each extraction has a 30% chance of success, and a corresponding type of embryo shard will drop upon success.
+ Each extraction has a 30% chance of success, and a corresponding type of embryo shard will drop upon success.
 
 You can change the chance of success in the configuration file _(config/croparium/English Config.json)_, by editing the valueof the key`"This value determines the success rate of obtaining embryo shards each time in the classic stonecutter  (Default: 0.3)"` 
 
