@@ -2,6 +2,8 @@
 
 ### _This page is currently under construction_
 
+[**简体中文主页**](https://github.com/litQA/Croparium/wiki/%E5%AE%B6)
+
 # Welcome to Croparium WIKI!
 Do you want to easily cultivate various resources in Minecraft just like growing crops? The Croparium mod makes it possible! It provides a brand-new way to obtain ores and all kinds of resources, allowing you to grow resources like farming crops! 
 
