@@ -33,6 +33,8 @@ _This page is currently under construction_
   <img width="850" height="850" alt="overworld embryo shards" src="https://github.com/user-attachments/assets/2b8f55a5-25a3-473c-ae88-51a448d7c776" />
 <img width="850" height="695" alt="overworld embryo shards2" src="https://github.com/user-attachments/assets/2e149952-f450-4a92-a277-ff4f7f5a186b" />
 <img width="850" height="250" alt="overworld embryo shards3" src="https://github.com/user-attachments/assets/e5845574-4598-40e5-bc09-8b8a4c2d8658" />
+
+- _Note that blocks related to tuff and muds are not available before 1.21._
 </details>
 
 ## Nether Embryo Shards <img width="16" height="16" alt="nether ore shard" src="https://github.com/user-attachments/assets/e1e023ae-98a9-4c0b-b41b-9236d674bfeb" />
