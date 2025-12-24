@@ -9,11 +9,11 @@ _This page is currently under construction_
 
 
 
-|![cplib stonecutter](https://github.com/user-attachments/assets/a7b1e024-40a0-4ef1-be22-69ef49f181ac) |
-| :---: |
-| Hold the corresponding material and right-click the stonecutter to attempt extraction. |
+![cplib stonecutter](https://github.com/user-attachments/assets/a7b1e024-40a0-4ef1-be22-69ef49f181ac)
 
-Each extraction has a 30% chance of success, and a corresponding type of embryo shard will drop upon success.
+- Hold the corresponding material and right-click the stonecutter to attempt extraction. 
+
+- Each extraction has a 30% chance of success, and a corresponding type of embryo shard will drop upon success.
 
 ## How to customize the success rate
 You can change the success rate in the configuration file, by editing the value of the key`"This value determines the success rate of obtaining embryo shards each time in the classic stonecutter  (Default: 0.3)"`. 
