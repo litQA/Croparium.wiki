@@ -16,11 +16,11 @@ _This page is currently under construction_
 - Each extraction has a 30% chance of success, and a corresponding type of embryo shard will drop upon success.
 
 ## How to customize the success rate
-You can change the success rate in the configuration file, by editing the value of the key`"This value determines the success rate of obtaining embryo shards each time in the classic stonecutter  (Default: 0.3)"`. 
+- You can change the success rate in the configuration file, by editing the value of the key`"This value determines the success rate of obtaining embryo shards each time in the classic stonecutter  (Default: 0.3)"`. 
 
-You can find this config in `config/croparium/English Config.json`.
+- You can find this config in `config/croparium/English Config.json`.
 
-Note that this value is expected to be set beyond 0.0 and below 1.0.
+- Note that this value is expected to be set beyond 0.0 and below 1.0.
 
 # The specific materials corresponding to different embryo shards
 ## Overworld Embryo Shards <img width="16" height="16" alt="ore shard" src="https://github.com/user-attachments/assets/23e0228d-f96e-4872-8e03-211662806a51" />
