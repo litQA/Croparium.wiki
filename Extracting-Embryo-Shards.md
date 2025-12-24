@@ -1,7 +1,7 @@
 
 <img width="850" height="400" alt="extracting embryo shards" src="https://github.com/user-attachments/assets/90ed23ea-10a5-4d0d-8707-518e591d3a60" />
 
-**This Page Helps You Learn How To Extract And Obtain Different Embryo Shards**
+## **This Page Helps You Learn How To Extract And Obtain Different Embryo Shards**
 
 _This page is currently under construction_
 
@@ -9,18 +9,21 @@ _This page is currently under construction_
 
 
 
-| ![cplib stonecutter](https://github.com/user-attachments/assets/6f3278a3-4a56-4c68-aca7-63ece3b49163)|
+|![cplib stonecutter](https://github.com/user-attachments/assets/a7b1e024-40a0-4ef1-be22-69ef49f181ac) |
 | :---: |
 | Hold the corresponding material and right-click the stonecutter to attempt extraction. |
 
+Each extraction has a 30% chance of success, and a corresponding type of embryo shard will drop upon success.
 
+## How to customize the success rate
+You can change the success rate in the configuration file, by editing the value of the key`"This value determines the success rate of obtaining embryo shards each time in the classic stonecutter  (Default: 0.3)"`. 
 
- Each extraction has a 30% chance of success, and a corresponding type of embryo shard will drop upon success.
+You can find this config in `config/croparium/English Config.json`.
 
-You can change the chance of success in the configuration file _(config/croparium/English Config.json)_, by editing the valueof the key`"This value determines the success rate of obtaining embryo shards each time in the classic stonecutter  (Default: 0.3)"` 
+Note that this value is expected to be set beyond 0.0 and below 1.0.
 
-The specific materials corresponding to different embryo shards are as follows.
-# Overworld Embryo Shards <img width="16" height="16" alt="ore shard" src="https://github.com/user-attachments/assets/23e0228d-f96e-4872-8e03-211662806a51" />
+# The specific materials corresponding to different embryo shards
+## Overworld Embryo Shards <img width="16" height="16" alt="ore shard" src="https://github.com/user-attachments/assets/23e0228d-f96e-4872-8e03-211662806a51" />
 
 - Common stones in the Overworld dimension (such as stone, cobblestone,deepslate, granite, sandstones) as well as the slabs, stairs and walls crafted from them. 
 - Hardened clay, terracotta, concrete and raw ore blocks from overworld are also extractable.
@@ -32,7 +35,7 @@ The specific materials corresponding to different embryo shards are as follows.
 <img width="850" height="250" alt="overworld embryo shards3" src="https://github.com/user-attachments/assets/e5845574-4598-40e5-bc09-8b8a4c2d8658" />
 </details>
 
-# Nether Embryo Shards <img width="16" height="16" alt="nether ore shard" src="https://github.com/user-attachments/assets/e1e023ae-98a9-4c0b-b41b-9236d674bfeb" />
+## Nether Embryo Shards <img width="16" height="16" alt="nether ore shard" src="https://github.com/user-attachments/assets/e1e023ae-98a9-4c0b-b41b-9236d674bfeb" />
 
 - Common stones in the Nether dimension as well as the slabs, stairs and walls crafted from them.
 - Items tagged `#cp_lib:embryo_material_nether`
@@ -42,7 +45,7 @@ The specific materials corresponding to different embryo shards are as follows.
 </details>
 
 
-# End Embryo Shards <img width="16" height="16" alt="end ore shard" src="https://github.com/user-attachments/assets/bd1f64ae-53b5-4518-831a-c768b79baf34" />
+## End Embryo Shards <img width="16" height="16" alt="end ore shard" src="https://github.com/user-attachments/assets/bd1f64ae-53b5-4518-831a-c768b79baf34" />
 - Common stones in the End dimension as well as the slabs, stairs and walls crafted from them.
 - Items tagged `#cp_lib:embryo_material_end`
 <details open>
@@ -50,7 +53,7 @@ The specific materials corresponding to different embryo shards are as follows.
 <img width="850" height="200" alt="end embryo shards" src="https://github.com/user-attachments/assets/8d4a50f7-7706-4c3c-86e8-196536fe3814" />
 </details>
 
-# Biomass Embryo Shards <img width="32" height="32" alt="biomass 32" src="https://github.com/user-attachments/assets/a101d926-1d81-4b97-a9b2-337c15ac1346" />
+## Biomass Embryo Shards <img width="32" height="32" alt="biomass 32" src="https://github.com/user-attachments/assets/a101d926-1d81-4b97-a9b2-337c15ac1346" />
 
 - Rotten flesh block, Fermented biomass block, Entity head and some other biomass blocks.
 - Items tagged `#cp_lib:embryo_material_biomass`
@@ -65,7 +68,7 @@ The specific materials corresponding to different embryo shards are as follows.
 <img width="850" height="200" alt="biomass embryo shards" src="https://github.com/user-attachments/assets/54fa18af-430a-4765-bc11-e012e3e329b6" />
 </details>
 
-# Tough Embryo Shards<img width="16" height="16" alt="tough ore shard" src="https://github.com/user-attachments/assets/60ff2e77-fa09-408a-a556-5b87b70b7ce2" />
+## Tough Embryo Shards<img width="16" height="16" alt="tough ore shard" src="https://github.com/user-attachments/assets/60ff2e77-fa09-408a-a556-5b87b70b7ce2" />
 
 
 
@@ -76,7 +79,7 @@ The specific materials corresponding to different embryo shards are as follows.
 <img width="850" height="100" alt="tough embryo shards" src="https://github.com/user-attachments/assets/15d20754-ee41-4b5e-b588-564a7beeab2e" />
 </details>
 
-# Marine Embryo Shards <img width="16" height="16" alt="marine ore shard" src="https://github.com/user-attachments/assets/cf64a0ff-7c4f-4ec3-82f6-db8ecf253c8c" />
+## Marine Embryo Shards <img width="16" height="16" alt="marine ore shard" src="https://github.com/user-attachments/assets/cf64a0ff-7c4f-4ec3-82f6-db8ecf253c8c" />
 - Sea lanterns, Prismarine stones and the slabs, stairs and walls crafted from them. 
 - Items tagged `#cp_lib:embryo_material_marine`
 
@@ -88,7 +91,7 @@ The specific materials corresponding to different embryo shards are as follows.
 </details>
 
 
-# Sweet Embryo Shards <img width="16" height="16" alt="honey ore shard" src="https://github.com/user-attachments/assets/c6f7c273-93c2-48b4-b424-924e93f227bc" />
+## Sweet Embryo Shards <img width="16" height="16" alt="honey ore shard" src="https://github.com/user-attachments/assets/c6f7c273-93c2-48b4-b424-924e93f227bc" />
 
 - Honey block, honeycomb block and bee nest.
 - Items tagged `#cp_lib:embryo_material_marine`
