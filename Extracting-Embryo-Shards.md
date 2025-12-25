@@ -4,7 +4,11 @@
 # This Page Helps You Obtain Embryo Shards
 
 _This page is currently under construction_
-# Contents
+
+
+<details open>
+  <summary>Contents</summary>
+
 [Classic Stonecutter Recipe](https://github.com/litQA/Croparium/wiki/Extracting-Embryo-Shards#classic-stonecutter-recipe)
 
 [How to customize the success rate](https://github.com/litQA/Croparium/wiki/Extracting-Embryo-Shards#how-to-customize-the-success-rate)
@@ -26,6 +30,8 @@ _This page is currently under construction_
 &nbsp; &nbsp; &nbsp; &nbsp; [<img width="16" height="16" alt="honey ore shard" src="https://github.com/user-attachments/assets/c6f7c273-93c2-48b4-b424-924e93f227bc" /> Sweet Embryo Shards](https://github.com/litQA/Croparium/wiki/Extracting-Embryo-Shards#sweet-embryo-shards-)
 
 &nbsp; &nbsp; &nbsp; &nbsp; [<img width="16" height="16" alt="aether ore shard" src="https://github.com/user-attachments/assets/7503f7c6-fa32-4949-b5b6-183f94aab77a" /> Aether Embryo Shards](https://github.com/litQA/Croparium/wiki/Extracting-Embryo-Shards#aether-embryo-shards-)
+
+</details>
 
 ## Classic Stonecutter Recipe
 
