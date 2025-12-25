@@ -30,13 +30,13 @@ There are 5 types of growable resourses in vanilla minecraft with this mod: **Ov
 
 
 
-## Nether Minerals
+### Nether Minerals
 
 |Recipe Template|All Growable Resoureses|
 |:---: |:---: |
 |<img width="260" height="160" alt="原版下界资源配方示例" src="https://github.com/user-attachments/assets/47e625c2-ba46-4d7e-98dc-e75275581022" />|<img width="260" height="160" alt="原版下界资源大全" src="https://github.com/user-attachments/assets/1ae216ee-60aa-4b62-8cbd-3baeb634c474" /> |
 
-## Biomass Resourses
+### Biomass Resourses
 
 |Recipe Template|All Growable Resoureses|
 |:---: |:---: |
@@ -45,7 +45,7 @@ There are 5 types of growable resourses in vanilla minecraft with this mod: **Ov
 
 
 
-## Marine Resourses
+### Marine Resourses
 
 |Recipe Template|All Growable Resoureses|
 |:---: |:---: |
@@ -54,7 +54,7 @@ There are 5 types of growable resourses in vanilla minecraft with this mod: **Ov
 
 
 
-## Sweet Resourses
+### Sweet Resourses
 
 |Recipe Template|All Growable Resoureses|
 |:---: |:---: |
