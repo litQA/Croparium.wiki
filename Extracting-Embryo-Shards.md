@@ -5,7 +5,27 @@
 
 _This page is currently under construction_
 # Contents
+[Classic Stonecutter Recipe](https://github.com/litQA/Croparium/wiki/Extracting-Embryo-Shards#classic-stonecutter-recipe)
 
+[How to customize the success rate](https://github.com/litQA/Croparium/wiki/Extracting-Embryo-Shards#how-to-customize-the-success-rate)
+
+[The specific materials corresponding to different embryo shards](https://github.com/litQA/Croparium/wiki/Extracting-Embryo-Shards#the-specific-materials-corresponding-to-different-embryo-shards)
+
+&nbsp; &nbsp; &nbsp; &nbsp; [Overworld Embryo Shards <img width="16" height="16" alt="ore shard" src="https://github.com/user-attachments/assets/23e0228d-f96e-4872-8e03-211662806a51" />](https://github.com/litQA/Croparium/wiki/Extracting-Embryo-Shards#overworld-embryo-shards-)
+
+&nbsp; &nbsp; &nbsp; &nbsp; [Nether Embryo Shards <img width="16" height="16" alt="nether ore shard" src="https://github.com/user-attachments/assets/e1e023ae-98a9-4c0b-b41b-9236d674bfeb" />](https://github.com/litQA/Croparium/wiki/Extracting-Embryo-Shards#nether-embryo-shards-)
+
+&nbsp; &nbsp; &nbsp; &nbsp; [End Embryo Shards <img width="16" height="16" alt="end ore shard" src="https://github.com/user-attachments/assets/bd1f64ae-53b5-4518-831a-c768b79baf34" />](https://github.com/litQA/Croparium/wiki/Extracting-Embryo-Shards#end-embryo-shards-)
+
+&nbsp; &nbsp; &nbsp; &nbsp; [Biomass Embryo Shards <img width="32" height="32" alt="biomass 32" src="https://github.com/user-attachments/assets/a101d926-1d81-4b97-a9b2-337c15ac1346" />](https://github.com/litQA/Croparium/wiki/Extracting-Embryo-Shards#biomass-embryo-shards-)
+
+&nbsp; &nbsp; &nbsp; &nbsp; [Tough Embryo Shards<img width="16" height="16" alt="tough ore shard" src="https://github.com/user-attachments/assets/60ff2e77-fa09-408a-a556-5b87b70b7ce2" />](https://github.com/litQA/Croparium/wiki/Extracting-Embryo-Shards#tough-embryo-shards)
+
+&nbsp; &nbsp; &nbsp; &nbsp; [Marine Embryo Shards <img width="16" height="16" alt="marine ore shard" src="https://github.com/user-attachments/assets/cf64a0ff-7c4f-4ec3-82f6-db8ecf253c8c" />](https://github.com/litQA/Croparium/wiki/Extracting-Embryo-Shards#marine-embryo-shards-)
+
+&nbsp; &nbsp; &nbsp; &nbsp; [Sweet Embryo Shards <img width="16" height="16" alt="honey ore shard" src="https://github.com/user-attachments/assets/c6f7c273-93c2-48b4-b424-924e93f227bc" />](https://github.com/litQA/Croparium/wiki/Extracting-Embryo-Shards#sweet-embryo-shards-)
+
+&nbsp; &nbsp; &nbsp; &nbsp; [Aether Embryo Shards <img width="16" height="16" alt="aether ore shard" src="https://github.com/user-attachments/assets/7503f7c6-fa32-4949-b5b6-183f94aab77a" />](url)
 
 ## Classic Stonecutter Recipe
 
@@ -106,3 +126,9 @@ _This page is currently under construction_
 <img width="850" height="100" alt="sweet embryo shards" src="https://github.com/user-attachments/assets/4619b3a6-981d-42e2-a42a-f82a9ed4406a" />
 
 </details>
+
+### Aether Embryo Shards <img width="16" height="16" alt="aether ore shard" src="https://github.com/user-attachments/assets/7503f7c6-fa32-4949-b5b6-183f94aab77a" />
+
+
+
+
