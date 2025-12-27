@@ -1,7 +1,7 @@
 
 <img width="850" height="400" alt="extracting embryo shards" src="https://github.com/user-attachments/assets/90ed23ea-10a5-4d0d-8707-518e591d3a60" />
 
-# This Page Helps You Obtain Embryo Shards
+# This page helps you learn the extraction methods of embryo shards
 
 _This page is currently under construction_
 
