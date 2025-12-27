@@ -67,12 +67,12 @@ Expansion modules can be installed in the Reactor Core to enhance its functional
 
 ### Effects of Installed Modules
 
-#### <img width="260" height="160" alt="自动熔炼反应模块" src="https://github.com/user-attachments/assets/64adfb56-80da-4d6c-a1cb-eb38084e9b6d" /> AutoSmelting Reactor Module
+#### <img width="16" height="16" alt="module furnace" src="https://github.com/user-attachments/assets/50c0a198-7e64-4c6e-873e-dd8c3ef15a8a" /> AutoSmelting Reactor Module
 Automatically converts resources harvested within the Reactor Core's range into their smelted products.
 
 Installing multiple copies of this module has no additional effect.
 
-#### <img width="260" height="160" alt="自动收集反应模块" src="https://github.com/user-attachments/assets/31040b16-c1ff-4e14-a0dd-0ed487327c35" /> AutoCollecting Reactor Module
+#### <img width="16" height="16" alt="module gather" src="https://github.com/user-attachments/assets/03a803cb-aee9-4016-82b4-a7031594ff8f" /> AutoCollecting Reactor Module
 Automatically collects dropped items within the Reactor Core's range and transports them to the location of the Reactor Core.
 
 Installing multiple copies of this module has no additional effect.
@@ -80,17 +80,17 @@ Installing multiple copies of this module has no additional effect.
 ##### Core Barrel
 A "Reactor Barrel" can be crafted in any order using a Barrel and an AutoCollecting Reactor Module. When a Reactor Core equipped with an AutoCollecting Reactor Module harvests crops, if there is a Reactor Barrel within a 9×9×5 area centered on the Reactor Core, the Reactor Core will automatically store the collected resources in the Reactor Barrel.
 
-#### <img width="260" height="160" alt="时运反应模块" src="https://github.com/user-attachments/assets/024abc4d-3f93-45ec-8ee6-43a4a0ac9ce0" /> Fortune Reactor Module
+#### <img width="16" height="16" alt="module fortune" src="https://github.com/user-attachments/assets/beaa8eaa-8bd8-4fc9-a703-a4a130ebcca5" /> Fortune Reactor Module
 Grants a 1/3 chance to drop an additional unit of the product when harvesting crops.
 
 The effect stacks when multiple copies of this module are installed, with each module calculated independently.
 
-#### <img width="260" height="160" alt="经验反应模块" src="https://github.com/user-attachments/assets/3c903965-b1db-46f0-97da-a6b34abf0646" /> Experience Reactor Module
+#### <img width="16" height="16" alt="module xp" src="https://github.com/user-attachments/assets/d934493a-a375-47eb-a662-282d9448a109" /> Experience Reactor Module
 Generates 3 experience points at the Reactor Core's location each time a mature crop is successfully collected.
 
 When multiple copies of this module are installed, the experience output is tripled compared to the original value, but no resource products will be dropped.
 
-#### <img width="260" height="160" alt="农业反应模块" src="https://github.com/user-attachments/assets/a34466c5-7b63-4dc7-9344-441947fd5336" /> Agriculture Reactor Module
+#### <img width="16" height="16" alt="module agriculture" src="https://github.com/user-attachments/assets/abaf01ad-72c1-4773-b1d0-df904302c252" /> Agriculture Reactor Module
 _This module has poor compatibility with crops from other mods (e.g., Farmer's Delight)._
 
 Once installed, it can automatically accelerate the growth and harvest products of crops such as Wheat, Carrots, and Potatoes.
