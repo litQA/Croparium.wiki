@@ -54,6 +54,9 @@ If the effective range is set to the default values (Horizontal Multiplier = 6, 
 | 3 | 18 |  37|5 |
 | 4 | 24 | 49 | 7|
 
+### Special Properties
+In certain versions of Minecraft, an activated Reactor Core will keep the chunk where it is located force-loaded.
+
 ## Module System
 Expansion modules can be installed in the Reactor Core to enhance its functionality. A single Reactor Core can be equipped with a maximum of 2 modules at the same time.
 ### Obtaining
