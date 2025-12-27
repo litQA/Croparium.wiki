@@ -10,8 +10,8 @@ Do you want to easily cultivate various resources in Minecraft just like growing
 ~~_As is known, Mining ores using hands is extremely unhealthy._~~
 
 ## Useful Pages
-[Growable Resourses & Seeds Obtaining](https://github.com/litQA/Croparium/wiki/Growable-Resourses-&-Seeds-Obtaining)
+[**Growable Resourses & Seeds Obtaining**](https://github.com/litQA/Croparium/wiki/Growable-Resourses-&-Seeds-Obtaining)
 
-[Embryo Shard Extraction Guide](https://github.com/litQA/Croparium/wiki/Embryo-Shard-Extraction-Guide)
+[**Embryo Shard Extraction Guide**](https://github.com/litQA/Croparium/wiki/Embryo-Shard-Extraction-Guide)
 
-[Reactor Core Usage Guide](https://github.com/litQA/Croparium/wiki/Croparium-Reactor-Core-Usage-Guide)
+[**Reactor Core Usage Guide**](https://github.com/litQA/Croparium/wiki/Croparium-Reactor-Core-Usage-Guide)
