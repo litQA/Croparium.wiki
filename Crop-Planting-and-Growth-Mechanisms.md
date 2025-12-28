@@ -1,0 +1,1 @@
+# This Page details the planting process and growth mechanism of crops in Croparium.
