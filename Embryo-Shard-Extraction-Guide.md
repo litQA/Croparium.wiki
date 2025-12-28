@@ -107,7 +107,7 @@ _This page is currently under construction_
 
 </details>
 
-### Aether Embryo Shards <img width="16" height="16" alt="aether ore shard" src="https://github.com/user-attachments/assets/7503f7c6-fa32-4949-b5b6-183f94aab77a" />
+### <img width="16" height="16" alt="aether ore shard" src="https://github.com/user-attachments/assets/7503f7c6-fa32-4949-b5b6-183f94aab77a" /> Aether Embryo Shards 
 
 
 
