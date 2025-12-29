@@ -5,7 +5,7 @@
 # Welcome to Croparium WIKI!
 Do you want to easily cultivate various resources in Minecraft just like growing crops? The Croparium mod makes it possible! It provides a brand-new way to obtain ores and all kinds of resources, allowing you to grow resources like farming crops! 
 
-~~_As is known, Mining ores using hands is extremely unhealthy._~~
+~~_As is known, Mining using hands is extremely unhealthy._~~
 
 # Useful Pages
 [**Growable Resourses & Seeds Obtaining**](https://github.com/litQA/Croparium/wiki/Growable-Resourses-&-Seeds-Obtaining)
