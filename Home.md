@@ -10,6 +10,8 @@ Do you want to easily cultivate various resources in Minecraft just like growing
 # Useful Pages
 [**Growable Resourses & Seeds Obtaining**](https://github.com/litQA/Croparium/wiki/Growable-Resourses-&-Seeds-Obtaining)
 
+[**Crop Planting and Growth Mechanisms**](https://github.com/litQA/Croparium/wiki/Crop-Planting-and-Growth-Mechanisms)
+
 [**Embryo Shard Extraction Guide**](https://github.com/litQA/Croparium/wiki/Embryo-Shard-Extraction-Guide)
 
 [**Reactor Core Usage Guide**](https://github.com/litQA/Croparium/wiki/Croparium-Reactor-Core-Usage-Guide)
