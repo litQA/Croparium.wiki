@@ -1,5 +1,5 @@
-# This Page details the planting process and growth mechanism of crops in Croparium.
-_The professional content in this page may be beyond the scope of basic game knowledge._
+# This Page details the growing environment requirements and growth mechanisms of mod crops
+_Some readers may find it difficult to understand certain specialized content on this page._
 
 The crop entities of the "Ore Planting Technology" mod share similarities but are not entirely identical to the growth mechanisms of the original farmland crop entities. The growth rates of both types of crops are associated with the state of surrounding farmland blocks. However, the key differences are as follows: the growth determination of mod crops is not affected by the occupation of other adjacent crop entities, and their growth rate is constrained by environmental conditions within a 27-block range (3×3×3 cubic area) surrounding the crop, rather than the 9-block range (3×3 planar area) of the original crops. In addition, unlike the original crops, the crops of this mod can grow normally under any light level without meeting the minimum light threshold requirement. Furthermore, the mod crops must be planted on the corresponding type of farmland to survive.
 
