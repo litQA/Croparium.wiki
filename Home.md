@@ -1,4 +1,4 @@
-<img width="850" height="154" alt="title-en" src="https://github.com/user-attachments/assets/5a73c1a8-ac85-4bba-a0d9-23a8a7ff455b" />
+![标题](https://github.com/user-attachments/assets/acecc494-1e2c-40c0-bd0d-7ed819384289)
 
 
 [**简体中文主页**](https://github.com/litQA/Croparium/wiki/%E5%AE%B6)
