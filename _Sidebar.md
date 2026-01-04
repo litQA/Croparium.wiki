@@ -1,7 +1,7 @@
 <details open>
   <summary>Homepage丨首页</summary>
 
-- [**Home (English)**](https://github.com/litQA/Croparium/wiki)
+- [**Home (English Homepage)**](https://github.com/litQA/Croparium/wiki)
 - [**家（中国大陆地区简体首页）**](https://github.com/litQA/Croparium/wiki/%E5%AE%B6%EF%BC%88%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86%E5%9C%B0%E5%8C%BA%E7%AE%80%E4%BD%93%E9%A6%96%E9%A1%B5%EF%BC%89)
 - [**家（中国台灣省地区繁體首頁）**](https://github.com/litQA/Croparium/wiki/%E5%AE%B6%EF%BC%88%E4%B8%AD%E5%9B%BD%E5%8F%B0%E7%81%A3%E7%9C%81%E5%9C%B0%E5%8C%BA%E7%B9%81%E9%AB%94%E9%A6%96%E9%A0%81%EF%BC%89)
 </details>
