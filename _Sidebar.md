@@ -1,9 +1,10 @@
 <details open>
   <summary>Homepage丨首页</summary>
 
-- [**Home (English Homepage)**](https://github.com/litQA/Croparium/wiki)
+- [**English Homepage**](https://github.com/litQA/Croparium/wiki)
 - [**家（中国大陆地区简体首页）**](https://github.com/litQA/Croparium/wiki/%E5%AE%B6%EF%BC%88%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86%E5%9C%B0%E5%8C%BA%E7%AE%80%E4%BD%93%E9%A6%96%E9%A1%B5%EF%BC%89)
 - [**家（中国台灣省地区繁體首頁）**](https://github.com/litQA/Croparium/wiki/%E5%AE%B6%EF%BC%88%E4%B8%AD%E5%9B%BD%E5%8F%B0%E7%81%A3%E7%9C%81%E5%9C%B0%E5%8C%BA%E7%B9%81%E9%AB%94%E9%A6%96%E9%A0%81%EF%BC%89)
+- [**Русская главная страница**](https://github.com/litQA/Croparium/wiki/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F)
 </details>
 
 <details>
@@ -41,6 +42,7 @@
 
 <details>
   <summary>Русская страница</summary>
+- [**Главная**](https://github.com/litQA/Croparium/wiki/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F)
 
 - [**Извлечение Эссенции ресурсов**](https://github.com/litQA/Croparium/wiki/%D0%98%D0%B7%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%AD%D1%81%D1%81%D0%B5%D0%BD%D1%86%D0%B8%D0%B8-%D1%80%D0%B5%D1%81%D1%83%D1%80%D1%81%D0%BE%D0%B2)
 
